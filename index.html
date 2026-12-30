@@ -797,6 +797,7 @@ body {
   color: var(--butter-ink);
   margin-bottom: 9px;
 }
+.fw-nearby-bar .fw-mini-btn { flex-shrink: 0; white-space: nowrap; }
 .fw-nearby-bar-txt {
   display: flex;
   align-items: center;
@@ -2460,6 +2461,9 @@ body {
   #lucky-food-wheel { padding: 44px 18px 24px; }
   .fw-main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
   .fw-wheel-stage { max-width: 348px; }
+  .fw-item-top { flex-direction: column; align-items: stretch; gap: 6px; }
+  .fw-item-main { width: 100%; }
+  .fw-item-meta { width: 100%; padding-left: 35px; justify-content: space-between; }
 }
 
 @media (pointer: coarse) {
@@ -6399,6 +6403,7 @@ body {
           const list = [];
           result.poiList.pois.forEach(p => {
             if (!p || !p.name) return;
+            if (p.type && !/餐饮|快餐|小吃|甜品|咖啡|茶|糕|饮品|火锅|烧烤|餐厅|美食|面|粉|饺|粥|烧腊|料理|炸鸡|汉堡|披萨|烘焙|面包|酸奶|冰淇淋|酒馆|烧鸟/.test(p.type)) return;
             const cleaned = cleanShopCandidate(p.name) || { name: String(p.name).slice(0, 16), branch: '' };
             if (!cleaned.name || seenBrand.has(cleaned.name)) return;
             seenBrand.add(cleaned.name);
