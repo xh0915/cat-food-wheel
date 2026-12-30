@@ -3,20 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fbf6ee">
+<meta name="theme-color" content="#fff9f6">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="今天吃什么喵">
+<meta name="apple-mobile-web-app-title" content="果果的转盘">
+<meta property="og:title" content="果果专属 · 今天吃什么喵？">
+<meta property="og:description" content="专属于果果的治愈小猫美食转盘，今天想吃什么都由果果说了算～">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23fbf4e6%22%2F%3E%3Cpath%20d%3D%22M16%2029L12%2012l15%209zM48%2029l4-17-15%209z%22%20fill%3D%22%23fffdf8%22%20stroke%3D%22%235a423b%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M17.5%2023.5L15.8%2016.5%2022.5%2020.5zM46.5%2023.5l1.7-7-6.7%204z%22%20fill%3D%22%23f9bfd0%22%2F%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2237%22%20rx%3D%2220%22%20ry%3D%2218%22%20fill%3D%22%23fffdf8%22%20stroke%3D%22%235a423b%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2234.5%22%20r%3D%222.7%22%20fill%3D%22%234d3832%22%2F%3E%3Ccircle%20cx%3D%2239.5%22%20cy%3D%2234.5%22%20r%3D%222.7%22%20fill%3D%22%234d3832%22%2F%3E%3Cellipse%20cx%3D%2219.5%22%20cy%3D%2239.5%22%20rx%3D%224%22%20ry%3D%222.2%22%20fill%3D%22%23ffc6d6%22%2F%3E%3Cellipse%20cx%3D%2244.5%22%20cy%3D%2239.5%22%20rx%3D%224%22%20ry%3D%222.2%22%20fill%3D%22%23ffc6d6%22%2F%3E%3Cpath%20d%3D%22M28%2040.5q2%202.6%204%200q2%202.6%204%200%22%20fill%3D%22none%22%20stroke%3D%22%235a423b%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
-<title>今天吃什么喵？· 小猫美食转盘</title>
+<title>果果专属 · 今天吃什么喵？</title>
 <style>
 html, body {
   margin: 0;
   padding: 0;
-  background: #f3eae0;
+  background: #f7e6e2;
   overscroll-behavior-y: none;
   -webkit-text-size-adjust: 100%;
 }
@@ -34,13 +36,13 @@ body {
   width: 100%;
 }
 @media (max-width: 767px) {
-  html, body { background: #fbf6ee; }
+  html, body { background: #fff9f6; }
   body { padding: 0; }
 }
 </style>
 </head>
 <body>
-<div id="lucky-food-wheel" class="state-idle" data-theme="cream">
+<div id="lucky-food-wheel" class="state-idle" data-theme="peach">
 <style>
 #lucky-food-wheel,
 #lucky-food-wheel *,
@@ -102,7 +104,63 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
-/* 主题 2：晴空野餐（呼应绘本中的晴空蓝与奶黄餐布） */
+/* 主题 2：蜜桃格纹（韩系日系奶油粉黄野餐格纹餐布） */
+#lucky-food-wheel[data-theme="peach"] {
+  --paper: #fff9f6;
+  --paper-deep: #faeae5;
+  --paper-dot: rgba(236, 152, 168, 0.16);
+  --paper-glow-1: rgba(255, 206, 198, 0.36);
+  --paper-glow-2: rgba(255, 232, 168, 0.34);
+  --awning-a: #ffbfc6;
+  --awning-b: #fffbf5;
+  --card: #fffefd;
+  --card-soft: #fff6f3;
+  --ink: #52383a;
+  --ink-2: #8a666b;
+  --ink-3: #b8969b;
+  --line: #f1d9d7;
+  --line-strong: #e4c2c0;
+  --pink: #f07b92;
+  --pink-soft: #ffe2e8;
+  --pink-deep: #d25772;
+  --butter: #ffe28d;
+  --butter-soft: #fff6d9;
+  --butter-ink: #846026;
+  --shadow-paper: 0 3px 0 #f0dbd8, 0 10px 24px rgba(176, 98, 108, 0.08);
+  background-image:
+    radial-gradient(circle at 12% 8%, var(--paper-glow-1), transparent 42%),
+    radial-gradient(circle at 88% 12%, var(--paper-glow-2), transparent 44%),
+    repeating-linear-gradient(0deg, rgba(255, 194, 206, 0.18) 0 18px, transparent 18px 36px),
+    repeating-linear-gradient(90deg, rgba(255, 214, 178, 0.16) 0 18px, transparent 18px 36px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+/* 主题 3：抹茶布丁（清新低饱和日杂抹茶奶油手账） */
+#lucky-food-wheel[data-theme="matcha"] {
+  --paper: #f5f9f0;
+  --paper-deep: #e8f0e1;
+  --paper-dot: rgba(126, 158, 114, 0.17);
+  --paper-glow-1: rgba(210, 236, 190, 0.42);
+  --paper-glow-2: rgba(255, 238, 180, 0.34);
+  --awning-a: #c0dfa8;
+  --awning-b: #fffdf7;
+  --card: #fffefb;
+  --card-soft: #f6faf1;
+  --ink: #3f4a39;
+  --ink-2: #6d7c64;
+  --ink-3: #99a790;
+  --line: #dbe6d2;
+  --line-strong: #c4d6b7;
+  --pink: #7ab56a;
+  --pink-soft: #e7f4e1;
+  --pink-deep: #4e8740;
+  --butter: #ffe48f;
+  --butter-soft: #fff7da;
+  --butter-ink: #7a5c22;
+  --shadow-paper: 0 3px 0 #dce7d3, 0 10px 24px rgba(84, 112, 72, 0.08);
+}
+
+/* 主题 4：晴空云朵（呼应绘本中的晴空蓝与奶黄餐布） */
 #lucky-food-wheel[data-theme="sky"] {
   --paper: #f4f8fc;
   --paper-deep: #e7eff7;
@@ -271,6 +329,21 @@ body {
   color: var(--ink);
   line-height: 1.2;
 }
+.fw-vip-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--pink-soft);
+  border: 1.5px solid rgba(239, 127, 157, 0.55);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--pink-deep);
+  white-space: nowrap;
+  letter-spacing: 0.4px;
+}
+.fw-vip-badge svg { width: 12px; height: 12px; flex-shrink: 0; }
 .fw-date-pill {
   display: inline-flex;
   align-items: center;
@@ -369,6 +442,15 @@ body {
   box-shadow: 0 4px 0 #ce5b7d, 0 8px 18px rgba(217, 98, 132, 0.25);
   text-shadow: 0 1px 1px rgba(145, 42, 74, 0.25);
 }
+#lucky-food-wheel[data-theme="peach"] .fw-btn-primary {
+  background: linear-gradient(180deg, #ff99a8, #ec7088);
+  box-shadow: 0 4px 0 #cf536c, 0 8px 18px rgba(236, 112, 136, 0.28);
+}
+#lucky-food-wheel[data-theme="matcha"] .fw-btn-primary {
+  background: linear-gradient(180deg, #8ec77e, #6ba65c);
+  box-shadow: 0 4px 0 #518744, 0 8px 18px rgba(107, 166, 92, 0.25);
+  text-shadow: 0 1px 1px rgba(46, 86, 38, 0.28);
+}
 #lucky-food-wheel[data-theme="sky"] .fw-btn-primary {
   background: linear-gradient(180deg, #7db9f0, #5596d6);
   box-shadow: 0 4px 0 #3f7ab6, 0 8px 18px rgba(72, 132, 196, 0.24);
@@ -451,6 +533,75 @@ body {
   background: var(--card);
   border-color: var(--pink);
   box-shadow: 0 0 0 3px rgba(239, 127, 157, 0.22);
+}
+
+/* 五色马卡龙糖豆皮肤浮层 */
+.fw-tpop {
+  position: absolute;
+  z-index: 42;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(274px, calc(100vw - 28px));
+  background: var(--card);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 20px;
+  box-shadow: 0 14px 34px rgba(52, 34, 24, 0.22), 0 3px 0 rgba(120, 92, 78, 0.16);
+  padding: 12px 13px 13px;
+}
+.fw-tpop-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.fw-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.fw-swatch-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 2px;
+  border-radius: 14px;
+  border: 1.5px solid transparent;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.fw-swatch-btn:hover { background: var(--card-soft); color: var(--ink); }
+.fw-swatch-btn.is-active {
+  background: var(--pink-soft);
+  border-color: var(--pink);
+  color: var(--pink-deep);
+}
+.fw-swatch-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #fffdf9;
+  box-shadow: 0 2px 6px rgba(80, 56, 44, 0.2);
+}
+
+/* 摸头杀飘浮小爱心动画 */
+.fw-float-heart {
+  position: fixed;
+  z-index: 130;
+  pointer-events: none;
+  width: 18px;
+  height: 18px;
+  animation: fw-heart-rise 0.95s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+@keyframes fw-heart-rise {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.5) rotate(-10deg); }
+  22% { opacity: 1; transform: translate(calc(-50% + var(--hx, 0px)), -18px) scale(1.12) rotate(8deg); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--hx, 0px)), -64px) scale(0.85) rotate(-6deg); }
 }
 
 /* 音乐设置浮层 */
@@ -656,6 +807,29 @@ body {
   will-change: transform;
 }
 
+/* 长按蓄力彩虹进度环 */
+.fw-charge-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+  width: 112px;
+  height: 112px;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+#lucky-food-wheel.state-charge .fw-charge-ring { opacity: 1; }
+#lucky-food-wheel.state-charge .fw-center {
+  animation: fw-cat-tremble 0.13s ease-in-out infinite;
+  box-shadow: 0 0 0 5px rgba(245, 146, 173, 0.28), 0 6px 18px rgba(217, 98, 132, 0.25);
+}
+@keyframes fw-cat-tremble {
+  0%, 100% { transform: translate(-50%, -50%) scale(0.95) rotate(-1.5deg); }
+  50% { transform: translate(-50%, -50%) scale(0.98) rotate(1.5deg); }
+}
+
 /* 中心手绘小猫按键 */
 .fw-center {
   position: absolute;
@@ -704,10 +878,15 @@ body {
 /* 猫脸表情状态机 */
 .fw-cat-eyes-idle { transform-origin: 42px 39px; animation: fw-cat-blink 4.6s ease-in-out infinite; }
 .fw-cat-eyes-spin,
+.fw-cat-eyes-charge,
+.fw-cat-sweat,
 .fw-cat-eyes-win,
 .fw-cat-eyes-empty,
 .fw-cat-mouth-win { display: none; }
 
+#lucky-food-wheel.state-charge .fw-cat-eyes-idle { display: none; }
+#lucky-food-wheel.state-charge .fw-cat-eyes-charge,
+#lucky-food-wheel.state-charge .fw-cat-sweat { display: inline; }
 #lucky-food-wheel.state-spin .fw-cat-eyes-idle { display: none; }
 #lucky-food-wheel.state-spin .fw-cat-eyes-spin { display: inline; }
 #lucky-food-wheel.state-win .fw-cat-eyes-idle { display: none; }
@@ -1126,6 +1305,27 @@ body {
 
 .fw-note { margin-top: 9px; font-size: 11.5px; color: var(--ink-3); line-height: 1.5; }
 
+/* 吃货手账成就徽章 */
+.fw-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.fw-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--butter-soft);
+  border: 1.5px solid rgba(226, 193, 111, 0.65);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--butter-ink);
+}
+.fw-badge-pill svg { width: 12px; height: 12px; }
+
 /* 历史记录与吃货统计 */
 .fw-hist-stats {
   display: flex;
@@ -1221,6 +1421,10 @@ body {
   pointer-events: none;
   transform: translateY(14px) scale(0.92);
   transition: opacity 0.22s ease, transform 0.22s ease;
+}
+#lucky-food-wheel[data-theme="matcha"] .fw-fab-top {
+  background: linear-gradient(180deg, #8ec77e, #6ba65c);
+  box-shadow: 0 6px 20px rgba(92, 148, 78, 0.32);
 }
 #lucky-food-wheel[data-theme="sky"] .fw-fab-top {
   background: linear-gradient(180deg, #7db9f0, #5596d6);
@@ -1355,6 +1559,121 @@ body {
   font-size: 11.5px;
   color: #9e857a;
 }
+/* 拍立得角标运势印章 & 换图工具 */
+.fw-stamp-badge {
+  position: absolute;
+  right: -10px;
+  top: -12px;
+  z-index: 4;
+  transform: rotate(9deg);
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: #fffdf9;
+  border: 2px solid var(--stamp-color, #df6380);
+  box-shadow: inset 0 0 0 2px #fffdf9, inset 0 0 0 3px rgba(223, 99, 128, 0.3), 0 4px 10px rgba(90, 56, 44, 0.14);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: var(--stamp-color, #df6380);
+  pointer-events: none;
+  white-space: nowrap;
+}
+.fw-polaroid-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.fw-polaroid-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  color: #d96284;
+  cursor: pointer;
+}
+.fw-polaroid-link:hover { text-decoration: underline; }
+.fw-polaroid-link.is-muted { color: #9c8277; }
+
+/* 双人互选「你划我转」票券网格 */
+.fw-duo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.fw-duo-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 11px;
+  border-radius: 15px;
+  border: 1.5px solid var(--line);
+  background: var(--card-soft);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.16s ease;
+}
+.fw-duo-card:hover { border-color: var(--line-strong); }
+.fw-duo-card-ic {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #4d3832;
+}
+.fw-duo-card-ic svg { width: 15px; height: 15px; }
+.fw-duo-card-nm {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fw-duo-card.is-passed {
+  opacity: 0.56;
+  border-style: dashed;
+  background: var(--paper-deep);
+}
+.fw-duo-card.is-passed .fw-duo-card-nm { text-decoration: line-through; }
+.fw-duo-pass-tag {
+  position: absolute;
+  right: 7px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-8deg);
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #fde3ea;
+  border: 1.5px solid #ef7f9d;
+  color: #d05476;
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  display: none;
+}
+.fw-duo-card.is-passed .fw-duo-pass-tag { display: inline-block; }
+.fw-duo-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-2);
+  padding: 7px 11px;
+  border-radius: 12px;
+  background: var(--butter-soft);
+  border: 1px dashed rgba(226, 193, 111, 0.7);
+}
+
 .fw-polaroid-hint { font-size: 11px; color: #d96284; font-weight: 700; }
 
 .fw-result-name-wrap {
@@ -1492,6 +1811,8 @@ body {
   box-shadow: 0 8px 22px rgba(64, 42, 30, 0.16);
 }
 
+#fw-poster-overlay { z-index: 95; }
+
 /* 礼花画布 & 带撤销按钮的 Toast */
 .fw-confetti { position: fixed; inset: 0; z-index: 110; pointer-events: none; }
 
@@ -1552,8 +1873,9 @@ body {
   }
   .fw-catlogo { grid-column: 1; grid-row: 1; width: 40px; height: 37px; }
   .fw-headtxt { display: contents; }
-  .fw-title-row { grid-column: 2; grid-row: 1; gap: 4px; }
+  .fw-title-row { grid-column: 2; grid-row: 1; flex-direction: column; align-items: flex-start; gap: 2px; }
   .fw-title-row .fw-date-pill { display: none; }
+  .fw-vip-badge { font-size: 10px; padding: 1px 7px; line-height: 1.3; }
   .fw-head-tools { grid-column: 3; grid-row: 1; gap: 4px; }
   .fw-sub-row {
     grid-column: 1 / -1;
@@ -1564,7 +1886,7 @@ body {
     margin-top: 0;
   }
   .fw-sub-row .fw-date-pill { display: inline-flex; }
-  .fw-title { font-size: 17px; }
+  .fw-title { font-size: 16px; line-height: 1.2; }
   .fw-date-pill { font-size: 10.5px; padding: 1.5px 8px; }
   .fw-sub { margin-top: 0; font-size: 12px; }
   .fw-icon-btn { width: 34px; height: 34px; border-radius: 11px; }
@@ -1573,6 +1895,7 @@ body {
   .fw-wheel-col { position: static; }
   .fw-wheel-stage { max-width: min(88vw, 354px); padding-top: 10px; }
   .fw-center { width: 86px; height: 86px; }
+  .fw-charge-ring { width: 102px; height: 102px; }
   .fw-hub-svg { width: 76px; height: 68px; }
   .fw-btn-primary { padding: 12px 26px; font-size: 15.5px; }
   .fw-mobile-tabs { display: flex; }
@@ -1649,17 +1972,21 @@ body {
 
     <div class="fw-headtxt">
       <div class="fw-title-row">
-        <h1 class="fw-title" id="fw-greeting-title">今天吃什么喵？</h1>
+        <span class="fw-vip-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4L3 18zm1 2.5h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2z"/></svg>
+          果果专属
+        </span>
+        <h1 class="fw-title" id="fw-greeting-title">果果今天吃什么喵？</h1>
         <span class="fw-date-pill" id="fw-date-pill"></span>
       </div>
       <div class="fw-sub-row">
         <span class="fw-date-pill" id="fw-date-pill-mob"></span>
-        <div class="fw-sub" id="fw-greeting-sub">把常吃的店放进转盘，交给小猫决定</div>
+        <div class="fw-sub" id="fw-greeting-sub">小猫随时待命，今天吃什么都听果果的</div>
       </div>
     </div>
 
     <div class="fw-head-tools">
-      <button type="button" class="fw-btn fw-icon-btn" id="fw-theme-btn" aria-label="切换纸张皮肤" title="切换纸张皮肤（奶油 / 晴空 / 深夜）"></button>
+      <button type="button" class="fw-btn fw-icon-btn" id="fw-theme-btn" aria-label="切换纸张皮肤" aria-expanded="false" title="切换五色手账纸张"></button>
       <button type="button" class="fw-btn fw-icon-btn" id="fw-sound" aria-label="音效开关" title="音效开关"></button>
       <button type="button" class="fw-btn fw-icon-btn" id="fw-music" aria-label="背景音乐设置" aria-expanded="false" title="背景音乐">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1668,13 +1995,40 @@ body {
           <circle cx="17.5" cy="16" r="2.5" fill="currentColor" fill-opacity="0.16"/>
         </svg>
       </button>
-      <button type="button" class="fw-btn fw-icon-btn" id="fw-share-open" aria-label="定制分享或导入菜单" title="发给朋友 / 导出定制版">
+      <button type="button" class="fw-btn fw-icon-btn" id="fw-share-open" aria-label="定制分享或导入菜单" title="发给朋友 / 生成专属网址">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/>
           <polyline points="16 6 12 2 8 6"/>
           <line x1="12" y1="2" x2="12" y2="15"/>
         </svg>
       </button>
+
+      <!-- 五色甜品手账皮肤色板 -->
+      <div class="fw-tpop" id="fw-tpop" hidden>
+        <div class="fw-tpop-title">选一张今天喜欢的纸</div>
+        <div class="fw-swatch-grid" id="fw-swatch-grid">
+          <button type="button" class="fw-swatch-btn" data-theme-pick="cream">
+            <span class="fw-swatch-dot" style="background:linear-gradient(135deg,#fff8ec 50%,#f8bfd0 50%);"></span>
+            <span>奶油</span>
+          </button>
+          <button type="button" class="fw-swatch-btn" data-theme-pick="peach">
+            <span class="fw-swatch-dot" style="background:linear-gradient(135deg,#ffd0d8 50%,#ffe3a8 50%);"></span>
+            <span>蜜桃</span>
+          </button>
+          <button type="button" class="fw-swatch-btn" data-theme-pick="matcha">
+            <span class="fw-swatch-dot" style="background:linear-gradient(135deg,#d6ebc8 50%,#fff6d2 50%);"></span>
+            <span>抹茶</span>
+          </button>
+          <button type="button" class="fw-swatch-btn" data-theme-pick="sky">
+            <span class="fw-swatch-dot" style="background:linear-gradient(135deg,#c7e4fb 50%,#fff4c8 50%);"></span>
+            <span>晴空</span>
+          </button>
+          <button type="button" class="fw-swatch-btn" data-theme-pick="night">
+            <span class="fw-swatch-dot" style="background:linear-gradient(135deg,#3d302c 50%,#e7be67 50%);"></span>
+            <span>深夜</span>
+          </button>
+        </div>
+      </div>
 
       <!-- 背景音乐浮层 -->
       <div class="fw-mpop" id="fw-mpop" hidden>
@@ -1728,7 +2082,20 @@ body {
             </svg>
           </div>
 
-          <button type="button" class="fw-center" id="fw-center" aria-label="点击开始转盘">
+          <!-- 长按蓄力彩虹能量环 -->
+          <svg class="fw-charge-ring" viewBox="0 0 112 112" aria-hidden="true">
+            <defs>
+              <linearGradient id="fw-charge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f792b0"/>
+                <stop offset="50%" stop-color="#ffd86e"/>
+                <stop offset="100%" stop-color="#9ad4f7"/>
+              </linearGradient>
+            </defs>
+            <circle cx="56" cy="56" r="51" fill="none" stroke="rgba(255,253,248,0.65)" stroke-width="6"/>
+            <circle id="fw-charge-arc" cx="56" cy="56" r="51" fill="none" stroke="url(#fw-charge-grad)" stroke-width="6" stroke-linecap="round" stroke-dasharray="320.44" stroke-dashoffset="320.44"/>
+          </svg>
+
+          <button type="button" class="fw-center" id="fw-center" aria-label="轻点或长按蓄力开转">
             <svg class="fw-hub-svg" viewBox="0 0 84 74" aria-hidden="true">
               <path d="M20 26 L15 7 C14.6 5.2 16.8 4.2 18.2 5.3 L32 16 Z" fill="#fffdf8" stroke="#5a423b" stroke-width="2.4" stroke-linejoin="round"/>
               <path d="M64 26 L69 7 C69.4 5.2 67.2 4.2 65.8 5.3 L52 16 Z" fill="#fffdf8" stroke="#5a423b" stroke-width="2.4" stroke-linejoin="round"/>
@@ -1743,6 +2110,11 @@ body {
                 <circle cx="29.8" cy="37.8" r="1.2" fill="#fff"/>
                 <circle cx="51.8" cy="37.8" r="1.2" fill="#fff"/>
               </g>
+              <g class="fw-cat-eyes-charge" fill="none" stroke="#4d3832" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="27,36 34,39 27,42"/>
+                <polyline points="57,36 50,39 57,42"/>
+              </g>
+              <path class="fw-cat-sweat" d="M66 25 c2.5 3.6 3.5 5.4 3.5 7 a3.5 3.5 0 0 1-7 0 c0-1.6 1-3.4 3.5-7z" fill="#9cd2f8" stroke="#5a423b" stroke-width="1.3"/>
               <g class="fw-cat-eyes-spin" fill="none" stroke="#4d3832" stroke-width="2.5" stroke-linecap="round">
                 <path d="M26 40 q5 -5.5 10 0"/>
                 <path d="M48 40 q5 -5.5 10 0"/>
@@ -1783,6 +2155,10 @@ body {
 
       <!-- 模式小胶囊 -->
       <div class="fw-mode-row">
+        <button type="button" class="fw-chip-toggle" id="fw-duo-open" title="和朋友/对象一人划掉几家不想吃的，剩下的交给小猫开转">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>双人互选</span>
+        </button>
         <button type="button" class="fw-chip-toggle" id="fw-elim-toggle" aria-pressed="false" title="每抽中一项自动暂出，适合排除法纠结症">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
           <span id="fw-elim-label">淘汰模式：关</span>
@@ -1793,7 +2169,7 @@ body {
         </button>
       </div>
 
-      <div class="fw-hint" id="fw-hint">轻点小猫或拨动转盘开转 · 点星标可给偏爱的店加权</div>
+      <div class="fw-hint" id="fw-hint">轻点或长按小猫蓄力开转 · 也可以直接拨动转盘</div>
     </section>
 
     <!-- 右栏：菜单列表与历史记录 -->
@@ -1862,6 +2238,7 @@ body {
           </span>
           <button type="button" class="fw-mini-btn" id="fw-hclear">清空</button>
         </div>
+        <div class="fw-badges-row" id="fw-badges-row" hidden></div>
         <div class="fw-hist-stats" id="fw-hist-stats" hidden></div>
         <div class="fw-history" id="fw-history"></div>
       </div>
@@ -1892,16 +2269,23 @@ body {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
 
-      <div class="fw-rlabel" id="fw-rlabel">今日饭签 · 小猫拍板</div>
+      <div class="fw-rlabel" id="fw-rlabel">果果的今日饭签 · 小猫拍板</div>
 
-      <div class="fw-polaroid" id="fw-polaroid" title="点一下展开完整插画">
-        <div class="fw-polaroid-imgwrap">
+      <div class="fw-polaroid" id="fw-polaroid" title="点图片展开完整插画">
+        <div class="fw-stamp-badge" id="fw-r-stamp-badge">大吉 · 碳水免罪</div>
+        <div class="fw-polaroid-imgwrap" id="fw-polaroid-imgwrap">
           <img id="fw-r-img" alt="小猫手绘插画" src="">
         </div>
         <div class="fw-polaroid-cap">
           <span id="fw-r-stamp"></span>
-          <span class="fw-polaroid-hint" id="fw-polaroid-hint">轻点看全图</span>
+          <span class="fw-polaroid-tools">
+            <button type="button" class="fw-polaroid-link" id="fw-swap-img">换插画</button>
+            <button type="button" class="fw-polaroid-link" id="fw-upload-img-btn">传照片</button>
+            <button type="button" class="fw-polaroid-link is-muted" id="fw-clear-photo-btn" hidden>删照片</button>
+            <span class="fw-polaroid-hint" id="fw-polaroid-hint">看全图</span>
+          </span>
         </div>
+        <input type="file" id="fw-custom-photo-in" accept="image/*" hidden>
       </div>
 
       <div class="fw-result-name-wrap">
@@ -1928,7 +2312,7 @@ body {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
           保存饭签图
         </button>
-        <button type="button" class="fw-btn fw-btn-soft" id="fw-mark-eaten">就吃这个</button>
+        <button type="button" class="fw-btn fw-btn-soft" id="fw-mark-eaten">果果开吃啦</button>
         <button type="button" class="fw-btn fw-btn-soft" id="fw-again">再抽一次</button>
         <button type="button" class="fw-btn fw-btn-dashed" id="fw-reroll">刚吃过，换一个</button>
         <button type="button" class="fw-btn fw-btn-dashed" id="fw-remove">移出菜单</button>
@@ -1981,16 +2365,22 @@ body {
     <p class="fw-sheet-desc">可以把你整理好的宝藏店铺打包成一份新的离线 HTML 礼物直接发给对方，或者用轻巧口令互传单组菜单。</p>
 
     <div class="fw-share-block is-highlight">
-      <h4>1. 打包成 TA 的专属转盘（推荐）</h4>
-      <p>会直接把你当前的全部菜单分组、权重与备注写进一个新 HTML 文件，发微信/隔空投送给对方，点开就是你帮 TA 配好的店！</p>
+      <h4>1. 生成 TA 的专属转盘（推荐）</h4>
+      <p>写上定制抬头和一句小纸条，复制专属网址直接发微信，对方一点开就是你帮 TA 配好的皮肤与菜单！</p>
       <div class="fw-field-stack">
         <input type="text" class="fw-input" id="fw-gift-title-in" maxlength="16" placeholder="可选：定制抬头（如：小鱼的干饭转盘）">
-        <input type="text" class="fw-input" id="fw-gift-msg-in" maxlength="36" placeholder="可选：留一句小纸条（如：选好截图发我下单！）">
+        <input type="text" class="fw-input" id="fw-gift-msg-in" maxlength="36" placeholder="可选：留一句小纸条（如：选好饭签发我下单！）">
       </div>
-      <button type="button" class="fw-btn fw-btn-warm" id="fw-export-html" style="width:100%;">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        打包生成专属 HTML 文件
-      </button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="fw-btn fw-btn-warm" id="fw-copy-link" style="flex:1 1 150px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          复制专属网址
+        </button>
+        <button type="button" class="fw-btn fw-btn-soft" id="fw-export-html" style="flex:1 1 140px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          打包离线 HTML
+        </button>
+      </div>
     </div>
 
     <div class="fw-share-block">
@@ -2008,6 +2398,26 @@ body {
       <div class="fw-sheet-actions" style="margin-top:9px;">
         <button type="button" class="fw-btn fw-btn-soft" id="fw-import-confirm">导入为新分组</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- 双人互选「你划我转」防甩锅弹窗 -->
+<div class="fw-overlay" id="fw-duo-overlay" role="dialog" aria-modal="true" aria-label="双人互选你划我转" hidden>
+  <div class="fw-sheet">
+    <button type="button" class="fw-x" data-close-modal="fw-duo-overlay" aria-label="关闭">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 class="fw-sheet-title">双人互选 · 你划我转</h3>
+    <p class="fw-sheet-desc">先让 TA 点掉今天不想吃的几家店贴上「今日 PASS」封条，剩下的交给小猫开转，谁也不用背锅啦！</p>
+    <div class="fw-duo-status">
+      <span id="fw-duo-stat-txt">至少保留 2 家进转盘</span>
+      <button type="button" class="fw-mini-btn" id="fw-duo-reset">全部重选</button>
+    </div>
+    <div class="fw-duo-grid" id="fw-duo-grid"></div>
+    <div class="fw-sheet-actions">
+      <button type="button" class="fw-btn fw-btn-dashed" data-close-modal="fw-duo-overlay">取消</button>
+      <button type="button" class="fw-btn fw-btn-primary" id="fw-duo-go" style="padding:9px 20px;font-size:14px;">划好啦，交回小猫开转</button>
     </div>
   </div>
 </div>
@@ -2158,19 +2568,31 @@ body {
   ];
 
   const VERDICTS = [
-    '就吃这家，小猫拍板不许反悔',
-    '犹豫就会败北，趁热火速下单吧',
-    '今天胃口很不错，奖励自己吃顿好的',
-    '别再翻软件啦，就是它最有缘分',
-    '干饭人集合，快乐碳水正在派送',
-    '小猫掐指一算，这顿吃完心情会变好',
-    '顺从天意，今天就翻它牌子了'
+    '就吃这家，小猫替果果拍板啦',
+    '果果别犹豫啦，趁热火速下单吧',
+    '今天胃口超棒，奖励果果吃顿好的',
+    '别再翻软件啦，这家今天和果果最有缘',
+    '快乐碳水正在派送，果果开吃吧',
+    '小猫掐指一算，果果吃完这顿心情会变超好',
+    '顺从天意，今天就由果果翻它牌子啦'
   ];
 
   const REROLL_TEASES = [
-    '连换 2 次啦，心里是不是早就偷偷想好一家了？',
-    '已经连换 3 次啦，小猫看穿你了，快去吃心里那家吧～',
-    '再换小猫可要自己替你吃掉啦！'
+    '果果连换 2 次啦，心里是不是早就偷偷想好一家了？',
+    '已经连换 3 次啦，小猫看穿果果啦，快去吃心里那家吧～',
+    '再换小猫可要替果果先偷吃一口啦！'
+  ];
+
+  // 果果专属少女手账运势小印章
+  const FORTUNE_STAMPS = [
+    { text: '果果特权 · 吃不胖', color: '#df6380' },
+    { text: '大吉 · 碳水免罪', color: '#de7852' },
+    { text: '特甜 · 喝完不胖', color: '#df6380' },
+    { text: '果果大吉 · 免排队', color: '#4d8bc7' },
+    { text: '软乎 · 治愈满分', color: '#589452' },
+    { text: '超顺 · 外卖秒到', color: '#c48522' },
+    { text: '满分 · 胃口大开', color: '#9c64b3' },
+    { text: '圆满 · 开心加倍', color: '#de7852' }
   ];
 
   // 11 类手绘矢量食物小图标（跨平台完全统一，零缺字风险）
@@ -2222,17 +2644,19 @@ body {
 
   // ---------- DOM 引用 ----------
   const canvas = byId('fw-canvas'), wheelBox = byId('fw-wheel-box'), pointerEl = byId('fw-pointer'), wheelSection = byId('fw-wheel-section');
-  const centerBtn = byId('fw-center'), goTxt = byId('fw-go'), spinBtn = byId('fw-spin');
+  const centerBtn = byId('fw-center'), goTxt = byId('fw-go'), spinBtn = byId('fw-spin'), chargeArc = byId('fw-charge-arc');
   const livePill = byId('fw-live-pill'), liveIcon = byId('fw-live-icon'), liveName = byId('fw-live-name');
+  const duoOpenBtn = byId('fw-duo-open'), duoOverlay = byId('fw-duo-overlay'), duoGrid = byId('fw-duo-grid'), duoStatTxt = byId('fw-duo-stat-txt'), duoResetBtn = byId('fw-duo-reset'), duoGoBtn = byId('fw-duo-go');
   const elimToggle = byId('fw-elim-toggle'), elimLabel = byId('fw-elim-label'), restoreAllBtn = byId('fw-restore-all'), restoreLabel = byId('fw-restore-label');
-  const themeBtn = byId('fw-theme-btn'), soundBtn = byId('fw-sound'), musicBtn = byId('fw-music'), mpop = byId('fw-mpop');
+  const themeBtn = byId('fw-theme-btn'), tpop = byId('fw-tpop'), swatchGrid = byId('fw-swatch-grid');
+  const soundBtn = byId('fw-sound'), musicBtn = byId('fw-music'), mpop = byId('fw-mpop');
   const bgmToggle = byId('fw-bgm-toggle'), bgmVol = byId('fw-bgm-vol'), trackSunny = byId('fw-track-sunny'), trackCafe = byId('fw-track-cafe');
   const bgmFileBtn = byId('fw-bgm-file-btn'), bgmResetBtn = byId('fw-bgm-reset'), bgmFile = byId('fw-bgm-file'), bgmNameEl = byId('fw-bgm-name');
   const decksEl = byId('fw-decks'), deckHeading = byId('fw-deck-heading'), deckDelBtn = byId('fw-deck-del');
   const listEl = byId('fw-list'), countEl = byId('fw-count');
   const addName = byId('fw-add-name'), addPlatform = byId('fw-add-platform'), addBtn = byId('fw-add-btn');
   const shuffleBtn = byId('fw-shuffle'), presetBtn = byId('fw-preset'), clearBtn = byId('fw-clear');
-  const historyEl = byId('fw-history'), histStats = byId('fw-hist-stats'), hclearBtn = byId('fw-hclear');
+  const historyEl = byId('fw-history'), badgesRow = byId('fw-badges-row'), histStats = byId('fw-hist-stats'), hclearBtn = byId('fw-hclear');
   const tabListBtn = byId('fw-tab-list'), tabHistBtn = byId('fw-tab-hist');
   const tabListCnt = byId('fw-tab-list-cnt'), tabHistCnt = byId('fw-tab-hist-cnt');
   const panelList = byId('fw-panel-list'), panelHist = byId('fw-panel-hist');
@@ -2240,7 +2664,8 @@ body {
   const giftBanner = byId('fw-gift-banner'), giftMsgEl = byId('fw-gift-msg'), giftDismiss = byId('fw-gift-dismiss');
 
   const overlay = byId('fw-overlay'), closeBtn = byId('fw-close');
-  const polaroidEl = byId('fw-polaroid'), polaroidHint = byId('fw-polaroid-hint');
+  const polaroidEl = byId('fw-polaroid'), polaroidImgWrap = byId('fw-polaroid-imgwrap'), polaroidHint = byId('fw-polaroid-hint');
+  const rStampBadge = byId('fw-r-stamp-badge'), swapImgBtn = byId('fw-swap-img'), uploadImgBtn = byId('fw-upload-img-btn'), clearPhotoBtn = byId('fw-clear-photo-btn'), customPhotoIn = byId('fw-custom-photo-in');
   const rLabel = byId('fw-rlabel'), rImg = byId('fw-r-img'), rStamp = byId('fw-r-stamp');
   const rEmoji = byId('fw-r-emoji'), rName = byId('fw-r-name'), rNote = byId('fw-r-note'), rVerdict = byId('fw-r-verdict'), rPlatform = byId('fw-r-platform'), rTip = byId('fw-rtip');
   const copyBtn = byId('fw-copy'), openTb = byId('fw-open-tb'), openMt = byId('fw-open-mt'), openMap = byId('fw-open-map'), openDp = byId('fw-open-dp');
@@ -2249,7 +2674,7 @@ body {
   const batchOpenBtn = byId('fw-batch-open'), batchOverlay = byId('fw-batch-overlay'), batchText = byId('fw-batch-text'), batchConfirm = byId('fw-batch-confirm');
   const deckOverlay = byId('fw-deck-overlay'), newDeckName = byId('fw-new-deck-name'), newDeckConfirm = byId('fw-new-deck-confirm');
   const shareOpenBtn = byId('fw-share-open'), shareOverlay = byId('fw-share-overlay'), shareSummary = byId('fw-share-summary');
-  const giftTitleIn = byId('fw-gift-title-in'), giftMsgIn = byId('fw-gift-msg-in'), exportHtmlBtn = byId('fw-export-html');
+  const giftTitleIn = byId('fw-gift-title-in'), giftMsgIn = byId('fw-gift-msg-in'), copyLinkBtn = byId('fw-copy-link'), exportHtmlBtn = byId('fw-export-html');
   const copyCodeBtn = byId('fw-copy-code'), copyPlainBtn = byId('fw-copy-plain'), importText = byId('fw-import-text'), importConfirm = byId('fw-import-confirm');
   const posterOverlay = byId('fw-poster-overlay'), posterImg = byId('fw-poster-img'), posterDl = byId('fw-poster-dl');
   const guideOpenBtn = byId('fw-guide-open'), guideOverlay = byId('fw-guide-overlay');
@@ -2304,16 +2729,22 @@ body {
     bgmVol: 0.45,
     bgmTrack: 'sunny', // 'sunny' | 'cafe'
     elimMode: false,
-    theme: 'cream',    // 'cream' | 'sky' | 'night'
+    theme: 'peach',    // 默认少女蜜桃格纹，可随时切 5 套皮肤
     customTitle: '',
     giftMsg: '',
+    giftDismissed: false,
+    customPhoto: '',
     loadedBundleId: ''
   };
 
   let currentWinner = null;
   let currentWinnerHistoryIdx = -1;
   let currentWinnerImg = null;
+  let currentWinnerStamp = FORTUNE_STAMPS[0];
   let currentWinnerVerdict = '';
+  let currentPhotoIdx = 0;
+  let petCount = 0;
+  let duoPassedIds = new Set();
   let spinning = false;
   let rotation = 0;
   let highlightSliceIdx = -1;
@@ -2366,9 +2797,11 @@ body {
       if (typeof loaded.bgmVol === 'number') state.bgmVol = Math.max(0, Math.min(1, loaded.bgmVol));
       if (loaded.bgmTrack === 'sunny' || loaded.bgmTrack === 'cafe') state.bgmTrack = loaded.bgmTrack;
       if (typeof loaded.elimMode === 'boolean') state.elimMode = loaded.elimMode;
-      if (['cream', 'sky', 'night'].indexOf(loaded.theme) >= 0) state.theme = loaded.theme;
+      if (['cream', 'peach', 'matcha', 'sky', 'night'].indexOf(loaded.theme) >= 0) state.theme = loaded.theme;
       if (typeof loaded.customTitle === 'string') state.customTitle = loaded.customTitle.slice(0, 16);
       if (typeof loaded.giftMsg === 'string') state.giftMsg = loaded.giftMsg.slice(0, 36);
+      if (typeof loaded.giftDismissed === 'boolean') state.giftDismissed = loaded.giftDismissed;
+      if (typeof loaded.customPhoto === 'string' && loaded.customPhoto.indexOf('data:image/') === 0) state.customPhoto = loaded.customPhoto;
       if (typeof loaded.loadedBundleId === 'string') state.loadedBundleId = loaded.loadedBundleId;
     } else {
       try {
@@ -2398,7 +2831,7 @@ body {
         }));
         state.activeDeckId = CUSTOM_BUNDLE.activeDeckId || state.decks[0].id;
       }
-      if (['cream', 'sky', 'night'].indexOf(CUSTOM_BUNDLE.theme) >= 0) state.theme = CUSTOM_BUNDLE.theme;
+      if (['cream', 'peach', 'matcha', 'sky', 'night'].indexOf(CUSTOM_BUNDLE.theme) >= 0) state.theme = CUSTOM_BUNDLE.theme;
       if (typeof CUSTOM_BUNDLE.customTitle === 'string') state.customTitle = CUSTOM_BUNDLE.customTitle.slice(0, 16);
       if (typeof CUSTOM_BUNDLE.giftMsg === 'string') state.giftMsg = CUSTOM_BUNDLE.giftMsg.slice(0, 36);
       state.loadedBundleId = CUSTOM_BUNDLE.bundleId;
@@ -2410,29 +2843,32 @@ body {
     try { store.setItem(KEY_V2, JSON.stringify(state)); } catch (e) {}
   }
 
-  // ---------- 主题切换与外框同步 ----------
-  const THEME_ORDER = ['cream', 'sky', 'night'];
+  // ---------- 五色甜品手账主题与外框同步 ----------
+  const THEME_ORDER = ['cream', 'peach', 'matcha', 'sky', 'night'];
+  const PALETTE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".9" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".9" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".9" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-4.9-4.5-8.6-10-8.6z" fill="currentColor" fill-opacity="0.1"/></svg>';
   const THEME_META = {
-    cream: { label: '奶油原纸', bgDesk: '#f3eae0', bgMob: '#fbf6ee', meta: '#fbf6ee',
-      svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5" fill="currentColor" fill-opacity="0.16"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' },
-    sky: { label: '晴空野餐', bgDesk: '#e6eff8', bgMob: '#f4f8fc', meta: '#f4f8fc',
-      svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" fill="currentColor" fill-opacity="0.15"/></svg>' },
-    night: { label: '深夜食堂', bgDesk: '#1b1513', bgMob: '#27201e', meta: '#27201e',
-      svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" fill-opacity="0.18"/></svg>' }
+    cream:  { label: '奶油原纸', bgDesk: '#f3eae0', bgMob: '#fbf6ee', meta: '#fbf6ee', rimStroke: '#dfbcae', pearlA: '#f6b3c6', posterBg: '#fbf6ee', posterAwning: '#f8bfd0' },
+    peach:  { label: '蜜桃格纹', bgDesk: '#f7e6e2', bgMob: '#fff9f6', meta: '#fff9f6', rimStroke: '#e6c0be', pearlA: '#ff9fae', posterBg: '#fff8f5', posterAwning: '#ffbfc6' },
+    matcha: { label: '抹茶布丁', bgDesk: '#e6efe0', bgMob: '#f5f9f0', meta: '#f5f9f0', rimStroke: '#c3d6b8', pearlA: '#9fd290', posterBg: '#f5f9f0', posterAwning: '#c0dfa8' },
+    sky:    { label: '晴空云朵', bgDesk: '#e6eff8', bgMob: '#f4f8fc', meta: '#f4f8fc', rimStroke: '#c3d6e8', pearlA: '#9ecbf5', posterBg: '#f4f8fc', posterAwning: '#b8dcfa' },
+    night:  { label: '深夜食堂', bgDesk: '#1b1513', bgMob: '#27201e', meta: '#27201e', rimStroke: '#695750', pearlA: '#f6b3c6', posterBg: '#fbf6ee', posterAwning: '#f8bfd0' }
   };
 
   function applyTheme() {
     const t = THEME_META[state.theme] ? state.theme : 'cream';
     const meta = THEME_META[t];
     ROOT.setAttribute('data-theme', t);
-    themeBtn.innerHTML = meta.svg;
-    themeBtn.title = '当前皮肤：' + meta.label + '（点按切换）';
+    themeBtn.innerHTML = PALETTE_ICON_SVG;
+    themeBtn.title = '当前皮肤：' + meta.label + '（点按选五色纸张）';
+    swatchGrid.querySelectorAll('[data-theme-pick]').forEach(btn => {
+      btn.classList.toggle('is-active', btn.getAttribute('data-theme-pick') === t);
+    });
     const isMob = window.innerWidth < 768;
     document.documentElement.style.background = isMob ? meta.bgMob : meta.bgDesk;
     document.body.style.background = isMob ? meta.bgMob : meta.bgDesk;
     const tc = document.querySelector('meta[name="theme-color"]');
     if (tc) tc.setAttribute('content', meta.meta);
-    rimLayer = null; // 主题改变后重绘外盘配色
+    rimLayer = null;
     drawWheel();
   }
 
@@ -2442,29 +2878,35 @@ body {
     const now = new Date();
     const h = now.getHours() + now.getMinutes() / 60;
     const m = now.getMonth() + 1, d = now.getDate(), wd = WEEKDAYS[now.getDay()];
-    let title = '今天吃什么喵？';
-    let sub = '把常吃的店放进转盘，交给小猫决定';
-    let meal = '今日菜单';
+    let title = '果果今天吃什么喵？';
+    let sub = '小猫随时待命，今天吃什么都听果果的';
+    let meal = '果果食谱';
+    let defaultNote = '欢迎回到果果专属美食转盘，今天想吃什么都听果果的！';
     if (h >= 5 && h < 10.5) {
-      title = '早安，吃点啥喵？';
-      sub = '挑一顿元气早饭唤醒好心情';
+      title = '果果早安，吃点啥？';
+      sub = '挑一顿元气早饭开启果果的好心情';
       meal = '早安';
+      defaultNote = '早安果果！今天也要元气满满、好好吃早饭呀';
     } else if (h >= 10.5 && h < 14) {
-      title = '午饭吃什么喵？';
-      sub = '别刷软件了，中午让小猫拍板';
+      title = '果果午饭吃什么？';
+      sub = '别刷软件啦，中午让小猫帮果果拍板';
       meal = '午餐';
+      defaultNote = '果果午饭时间到～转一转，今天想吃啥都听果果的';
     } else if (h >= 14 && h < 17) {
-      title = '下午茶喝点啥喵？';
-      sub = '奶茶还是咖啡，转个圈续命';
+      title = '果果下午茶喝啥？';
+      sub = '奶茶还是小蛋糕，给果果续点甜';
       meal = '下午茶';
+      defaultNote = '下午茶续命时刻！给果果来一点甜丝丝的小快乐吧';
     } else if (h >= 17 && h < 21) {
-      title = '晚饭吃什么喵？';
-      sub = '辛苦一天啦，吃顿好的犒劳自己';
+      title = '果果晚饭吃什么？';
+      sub = '辛苦一天啦，奖励果果吃顿好的';
       meal = '晚餐';
+      defaultNote = '辛苦一天啦果果～晚饭不用纠结，小猫替你挑顿好吃的';
     } else {
-      title = '宵夜吃点啥喵？';
-      sub = '深夜食堂营业，烤串还是热汤面？';
+      title = '果果宵夜吃点啥？';
+      sub = '深夜小猫食堂，只为果果营业中';
       meal = '宵夜';
+      defaultNote = '深夜小猫食堂只为果果亮灯，烤串炸鸡还是热汤面？';
     }
     const dateLabel = m + '.' + d + ' ' + wd + ' · ' + meal;
     byId('fw-greeting-title').textContent = state.customTitle || title;
@@ -2472,8 +2914,9 @@ body {
     byId('fw-date-pill').textContent = dateLabel;
     const mobDate = byId('fw-date-pill-mob');
     if (mobDate) mobDate.textContent = dateLabel;
-    if (state.giftMsg) {
-      giftMsgEl.textContent = state.giftMsg;
+    const bannerTxt = state.giftMsg || (state.giftDismissed ? '' : defaultNote);
+    if (bannerTxt) {
+      giftMsgEl.textContent = bannerTxt;
       giftBanner.hidden = false;
     } else {
       giftBanner.hidden = true;
@@ -2498,7 +2941,7 @@ body {
     musicBtn.classList.toggle('is-active', state.bgm);
   }
   function setCatMood(mood) {
-    ROOT.classList.remove('state-idle', 'state-spin', 'state-win', 'state-empty');
+    ROOT.classList.remove('state-idle', 'state-charge', 'state-spin', 'state-win', 'state-empty');
     ROOT.classList.add('state-' + mood);
   }
 
@@ -2748,12 +3191,33 @@ body {
     });
   }
 
-  // ---------- 历史记录与吃货统计 ----------
+  // ---------- 历史记录、吃货徽章与重开明信片 ----------
   const pad = n => (n < 10 ? '0' + n : '' + n);
+  function computeBadges() {
+    const total = state.history.length;
+    const eaten = state.history.filter(h => h.eaten).length;
+    const teaCnt = state.history.filter(h => {
+      const k = guessIconKey(h.name);
+      return k === 'boba' || k === 'coffee' || k === 'cake';
+    }).length;
+    const hasNight = state.history.some(h => {
+      const hr = new Date(h.ts).getHours();
+      return hr >= 21 || hr < 4;
+    });
+    const list = [];
+    if (eaten >= 1) list.push('果果初打卡');
+    if (eaten >= 3) list.push('干饭小仙女');
+    if (teaCnt >= 2) list.push('奶茶续命官');
+    if (hasNight) list.push('深夜在逃公主');
+    if (total >= 8) list.push('果果的幸运星');
+    return list;
+  }
+
   function renderHistory() {
     tabHistCnt.textContent = String(state.history.length);
     historyEl.innerHTML = '';
     if (!state.history.length) {
+      badgesRow.hidden = true;
       histStats.hidden = true;
       const empty = document.createElement('div');
       empty.className = 'fw-empty';
@@ -2762,7 +3226,17 @@ body {
       return;
     }
 
-    // 统计最近常中店铺
+    const badges = computeBadges();
+    badgesRow.innerHTML = '';
+    badgesRow.hidden = badges.length === 0;
+    badges.forEach(b => {
+      const sp = document.createElement('span');
+      sp.className = 'fw-badge-pill';
+      sp.innerHTML = SVG_STAR + '<span></span>';
+      sp.children[1].textContent = b;
+      badgesRow.appendChild(sp);
+    });
+
     const freq = {};
     let topName = '', topCnt = 0;
     state.history.forEach(h => {
@@ -2784,7 +3258,7 @@ body {
       const chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'fw-hchip' + (h.eaten ? ' is-eaten' : '');
-      chip.title = '点按复制店名';
+      chip.title = '点按重开饭签明信片';
       const timeStr = (d.getMonth() + 1) + '/' + d.getDate() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
       const ic = document.createElement('span');
       ic.className = 'fw-hchip-icon';
@@ -2797,10 +3271,7 @@ body {
       chip.appendChild(ic);
       chip.appendChild(nm);
       chip.appendChild(tm);
-      chip.addEventListener('click', () => {
-        copyText(h.name);
-        toast('已复制「' + h.name + '」');
-      });
+      chip.addEventListener('click', () => reopenHistoryItem(h, idx));
       historyEl.appendChild(chip);
     });
   }
@@ -2877,7 +3348,7 @@ body {
     const cx = size / 2, cy = size / 2, R = size / 2 - 28;
     const plateR = R + 17;
     const isNight = state.theme === 'night';
-    const isSky = state.theme === 'sky';
+    const meta = THEME_META[state.theme] || THEME_META.cream;
 
     const rim = document.createElement('canvas');
     rim.width = Math.round(size * dpr);
@@ -2894,7 +3365,7 @@ body {
     // 花边瓷盘外圈
     const sc = 28, sr = 8.8;
     const plateFill = isNight ? '#3d322e' : '#fffdf8';
-    const plateStroke = isNight ? '#695750' : (isSky ? '#c3d6e8' : '#dfbcae');
+    const plateStroke = meta.rimStroke;
     for (let i = 0; i < sc; i++) {
       const a = (i / sc) * TAU;
       const px = cx + Math.cos(a) * plateR, py = cy + Math.sin(a) * plateR;
@@ -2917,7 +3388,7 @@ body {
       const px = cx + Math.cos(a) * (plateR + 1.5), py = cy + Math.sin(a) * (plateR + 1.5);
       r.beginPath();
       r.arc(px, py, 2.2, 0, TAU);
-      r.fillStyle = i % 2 === 0 ? (isSky ? '#9ecbf5' : '#f6b3c6') : '#f4d16e';
+      r.fillStyle = i % 2 === 0 ? meta.pearlA : '#f4d16e';
       r.fill();
     }
 
@@ -3617,7 +4088,7 @@ body {
   }
 
   // ---------- 弹窗管理（含背景防滚动穿透锁定） ----------
-  const ALL_MODALS = [overlay, batchOverlay, deckOverlay, shareOverlay, posterOverlay, guideOverlay];
+  const ALL_MODALS = [overlay, batchOverlay, deckOverlay, shareOverlay, duoOverlay, posterOverlay, guideOverlay];
   const modalTimers = new WeakMap();
   function syncScrollLock() {
     const anyOpen = ALL_MODALS.some(m => !m.hidden);
@@ -3658,22 +4129,36 @@ body {
     ov.addEventListener('click', e => { if (e.target === ov) closeModal(ov); });
   });
 
-  // ---------- 中奖展示 ----------
-  let lastImgIdx = -1;
-  function pickIllustration() {
-    if (!EMBED_IMAGES.length) return null;
-    let idx = Math.floor(Math.random() * EMBED_IMAGES.length);
-    if (EMBED_IMAGES.length > 1 && idx === lastImgIdx) idx = (idx + 1) % EMBED_IMAGES.length;
-    lastImgIdx = idx;
-    return EMBED_IMAGES[idx];
+  // ---------- 中奖展示、运势小印章、拍立得换图与自定义照片 ----------
+  function getPhotoPool() {
+    const pool = [];
+    if (state.customPhoto) pool.push({ src: state.customPhoto, pos: 'center 50%', isCustom: true });
+    EMBED_IMAGES.forEach(p => pool.push(p));
+    return pool;
   }
 
-  function showResult(o) {
+  function applyPolaroidPhoto(pic) {
+    currentWinnerImg = pic || null;
+    if (pic && pic.src) {
+      rImg.src = pic.src;
+      rImg.style.objectPosition = pic.pos || 'center 50%';
+    }
+    clearPhotoBtn.hidden = !state.customPhoto;
+  }
+
+  function applyFortuneStamp(st) {
+    currentWinnerStamp = st || FORTUNE_STAMPS[0];
+    rStampBadge.textContent = currentWinnerStamp.text;
+    rStampBadge.style.setProperty('--stamp-color', currentWinnerStamp.color);
+  }
+
+  function renderResultCard(o, opts) {
     currentWinner = o;
-    const now = new Date();
+    const isReopen = !!(opts && opts.reopen);
+    const stampDate = (opts && opts.ts) ? new Date(opts.ts) : new Date();
     const deck = activeDeck();
 
-    rLabel.textContent = (deck ? deck.name + ' · ' : '') + '小猫拍板';
+    rLabel.textContent = isReopen ? '果果的手账回看' : ('果果的今日饭签 · ' + (deck ? deck.name : '小猫拍板'));
     rEmoji.innerHTML = foodIconSvg(o.name);
     rName.textContent = o.name;
 
@@ -3684,14 +4169,18 @@ body {
       rNote.hidden = true;
     }
 
-    // 连续换一个时触发小猫调侃彩蛋
-    if (consecutiveRerolls >= 2) {
+    if (isReopen && opts.verdict) {
+      currentWinnerVerdict = opts.verdict;
+    } else if (consecutiveRerolls >= 2) {
       currentWinnerVerdict = REROLL_TEASES[Math.min(REROLL_TEASES.length - 1, consecutiveRerolls - 2)];
     } else {
       currentWinnerVerdict = VERDICTS[Math.floor(Math.random() * VERDICTS.length)];
     }
     rVerdict.textContent = currentWinnerVerdict;
-    rStamp.textContent = now.getFullYear() + '.' + pad(now.getMonth() + 1) + '.' + pad(now.getDate()) + ' ' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+    rStamp.textContent = stampDate.getFullYear() + '.' + pad(stampDate.getMonth() + 1) + '.' + pad(stampDate.getDate()) + ' ' + pad(stampDate.getHours()) + ':' + pad(stampDate.getMinutes());
+
+    const pickedStamp = (opts && opts.stamp) ? opts.stamp : FORTUNE_STAMPS[Math.floor(Math.random() * FORTUNE_STAMPS.length)];
+    applyFortuneStamp(pickedStamp);
 
     rPlatform.textContent = platformLabel(o.platform);
     rPlatform.className = 'fw-rplatform fw-plat-' + o.platform;
@@ -3713,24 +4202,37 @@ body {
       : '点平台按钮会自动复制店名，打开后直接粘贴搜索下单';
 
     polaroidEl.classList.remove('is-full');
-    polaroidHint.textContent = '轻点看全图';
-    const pic = pickIllustration();
-    currentWinnerImg = pic;
-    if (pic) {
-      rImg.src = pic.src;
-      rImg.style.objectPosition = pic.pos || 'center 50%';
+    polaroidHint.textContent = '看全图';
+    const pool = getPhotoPool();
+    if (pool.length) {
+      if (state.customPhoto && !isReopen) {
+        currentPhotoIdx = 0;
+      } else {
+        currentPhotoIdx = (currentPhotoIdx + 1) % pool.length;
+      }
+      applyPolaroidPhoto(pool[currentPhotoIdx]);
     }
+  }
 
+  function showResult(o) {
+    renderResultCard(o, { reopen: false });
     if (state.elimMode) {
       o.enabled = false;
       renderList();
       drawWheel();
     }
-
-    state.history.unshift({ name: o.name, platform: o.platform, ts: Date.now(), eaten: false });
+    state.history.unshift({
+      name: o.name,
+      platform: o.platform,
+      note: o.note || '',
+      stamp: currentWinnerStamp,
+      verdict: currentWinnerVerdict,
+      ts: Date.now(),
+      eaten: false
+    });
     state.history = state.history.slice(0, 24);
     currentWinnerHistoryIdx = 0;
-    markEatenBtn.textContent = '就吃这个';
+    markEatenBtn.textContent = '果果开吃啦';
     markEatenBtn.disabled = false;
 
     persist();
@@ -3739,9 +4241,81 @@ body {
     launchConfetti();
   }
 
-  polaroidEl.addEventListener('click', () => {
+  function reopenHistoryItem(h, idx) {
+    const matched = (activeDeck() && activeDeck().options.find(x => x.name === h.name)) || {
+      id: 'hist_' + idx,
+      name: h.name,
+      platform: h.platform || 'both',
+      note: h.note || ''
+    };
+    currentWinnerHistoryIdx = idx;
+    renderResultCard(matched, { reopen: true, ts: h.ts, stamp: h.stamp, verdict: h.verdict });
+    markEatenBtn.textContent = h.eaten ? '果果已打卡 ✓' : '果果开吃啦';
+    markEatenBtn.disabled = !!h.eaten;
+    openModal(overlay);
+    playPop();
+  }
+
+  function togglePolaroidFull() {
     const isFull = polaroidEl.classList.toggle('is-full');
-    polaroidHint.textContent = isFull ? '收起预览' : '轻点看全图';
+    polaroidHint.textContent = isFull ? '收起' : '看全图';
+  }
+  polaroidImgWrap.addEventListener('click', togglePolaroidFull);
+  polaroidHint.addEventListener('click', togglePolaroidFull);
+
+  swapImgBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    const pool = getPhotoPool();
+    if (!pool.length) return;
+    currentPhotoIdx = (currentPhotoIdx + 1) % pool.length;
+    applyPolaroidPhoto(pool[currentPhotoIdx]);
+    playPop();
+  });
+
+  uploadImgBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    customPhotoIn.click();
+  });
+
+  customPhotoIn.addEventListener('change', () => {
+    const f = customPhotoIn.files && customPhotoIn.files[0];
+    customPhotoIn.value = '';
+    if (!f) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const im = new Image();
+      im.onload = () => {
+        // 本地离线压缩到 560px 以内，节省手机存储且画质清晰
+        const maxSide = 560;
+        const scale = Math.min(1, maxSide / Math.max(im.width, im.height));
+        const cw = Math.max(1, Math.round(im.width * scale));
+        const ch = Math.max(1, Math.round(im.height * scale));
+        const cv = document.createElement('canvas');
+        cv.width = cw; cv.height = ch;
+        cv.getContext('2d').drawImage(im, 0, 0, cw, ch);
+        try {
+          state.customPhoto = cv.toDataURL('image/jpeg', 0.82);
+          persist();
+          currentPhotoIdx = 0;
+          applyPolaroidPhoto(getPhotoPool()[0]);
+          playPop();
+          toast('已换上你的专属贴纸照片（仅保存在本机）');
+        } catch (err) {
+          toast('图片太大啦，换一张轻巧一点的试试');
+        }
+      };
+      im.src = reader.result;
+    };
+    reader.readAsDataURL(f);
+  });
+
+  clearPhotoBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    state.customPhoto = '';
+    persist();
+    currentPhotoIdx = 0;
+    applyPolaroidPhoto(getPhotoPool()[0]);
+    toast('已移除自定义照片，恢复手绘插画');
   });
 
   // ---------- 离线生成「今日饭签」PNG 海报 ----------
@@ -3762,7 +4336,8 @@ body {
     c.width = W; c.height = H;
     const ctx = c.getContext('2d');
 
-    ctx.fillStyle = '#fbf6ee';
+    const meta = THEME_META[state.theme] || THEME_META.cream;
+    ctx.fillStyle = meta.posterBg;
     ctx.fillRect(0, 0, W, H);
 
     ctx.fillStyle = 'rgba(165, 132, 114, 0.16)';
@@ -3773,7 +4348,7 @@ body {
     }
 
     for (let x = 0; x < W; x += 48) {
-      ctx.fillStyle = (x / 48) % 2 === 0 ? '#f8bfd0' : '#fffaf2';
+      ctx.fillStyle = (x / 48) % 2 === 0 ? meta.posterAwning : '#fffaf2';
       ctx.fillRect(x, 0, 48, 30);
       ctx.beginPath(); ctx.arc(x + 24, 30, 24, 0, Math.PI); ctx.fill();
     }
@@ -3807,7 +4382,7 @@ body {
     ctx.restore();
 
     const deck = activeDeck();
-    const badgeTxt = (deck ? deck.name + ' · ' : '') + '今日饭签';
+    const badgeTxt = '果果的今日饭签 · ' + (deck ? deck.name : '小猫拍板');
     ctx.font = '700 24px ' + LABEL_FONT;
     const bw = Math.max(210, ctx.measureText(badgeTxt).width + 52);
     ctx.fillStyle = '#fff5d4';
@@ -3878,7 +4453,7 @@ body {
 
       ctx.font = '600 20px ' + LABEL_FONT;
       ctx.fillStyle = '#a58c80';
-      ctx.fillText((state.customTitle || '今天吃什么喵') + ' · 小猫决定好了', W / 2, H - 34);
+      ctx.fillText((state.customTitle || '果果专属美食转盘') + ' · 今天也要好好吃饭', W / 2, H - 34);
 
       const url = c.toDataURL('image/png');
       posterImg.src = url;
@@ -3907,6 +4482,25 @@ body {
         const pyRatio = posMatch ? parseInt(posMatch[1], 10) / 100 : 0.5;
         ctx.drawImage(im, imgBoxX + (imgBoxW - dw) / 2, imgBoxY + (imgBoxH - dh) * pyRatio, dw, dh);
         ctx.restore();
+        // 在相框右上角盖上倾斜手绘运势小印章
+        if (currentWinnerStamp && currentWinnerStamp.text) {
+          ctx.save();
+          ctx.translate(imgBoxX + imgBoxW - 36, imgBoxY + 14);
+          ctx.rotate(0.15);
+          ctx.font = '800 20px ' + LABEL_FONT;
+          const sw = ctx.measureText(currentWinnerStamp.text).width + 30;
+          ctx.fillStyle = '#fffdf8';
+          roundRectPath(ctx, -sw / 2, -20, sw, 40, 12);
+          ctx.fill();
+          ctx.lineWidth = 3;
+          ctx.strokeStyle = currentWinnerStamp.color || '#df6380';
+          ctx.stroke();
+          ctx.fillStyle = currentWinnerStamp.color || '#df6380';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(currentWinnerStamp.text, 0, 1);
+          ctx.restore();
+        }
         finalizePoster();
       };
       im.onerror = finalizePoster;
@@ -4053,37 +4647,82 @@ body {
     toast('已加入「' + name + '」');
   }
 
-  function encodeMenuCode(deck) {
-    const payload = { n: deck.name, o: deck.options.map(x => [x.name, x.platform, x.weight, x.note || '']) };
-    const bytes = new TextEncoder().encode(JSON.stringify(payload));
+  function encodeB64Obj(obj) {
+    const bytes = new TextEncoder().encode(JSON.stringify(obj));
     let bin = '';
     for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-    return 'CATMENU:' + btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function decodeB64Obj(b64url) {
+    try {
+      let b64 = String(b64url || '').replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return JSON.parse(new TextDecoder().decode(bytes));
+    } catch (e) { return null; }
+  }
+
+  function encodeMenuCode(deck) {
+    return 'CATMENU:' + encodeB64Obj({ n: deck.name, o: deck.options.map(x => [x.name, x.platform, x.weight, x.note || '']) });
   }
 
   function decodeMenuCode(raw) {
     const m = /CATMENU:([A-Za-z0-9_-]+)/.exec(String(raw || '').trim());
     if (!m) return null;
-    try {
-      let b64 = m[1].replace(/-/g, '+').replace(/_/g, '/');
-      while (b64.length % 4) b64 += '=';
-      const bin = atob(b64);
-      const bytes = new Uint8Array(bin.length);
-      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      const obj = JSON.parse(new TextDecoder().decode(bytes));
-      if (!obj || !Array.isArray(obj.o) || !obj.o.length) return null;
-      return {
-        name: String(obj.n || '朋友的菜单').slice(0, 10),
-        options: obj.o.slice(0, MAX_OPTIONS).map(arr => normalizeOption({
-          name: arr[0], platform: arr[1], weight: arr[2], note: arr[3] || ''
-        })).filter(x => x.name)
-      };
-    } catch (e) { return null; }
+    const obj = decodeB64Obj(m[1]);
+    if (!obj || !Array.isArray(obj.o) || !obj.o.length) return null;
+    return {
+      name: String(obj.n || '朋友的菜单').slice(0, 10),
+      options: obj.o.slice(0, MAX_OPTIONS).map(arr => normalizeOption({
+        name: arr[0], platform: arr[1], weight: arr[2], note: arr[3] || ''
+      })).filter(x => x.name)
+    };
+  }
+
+  // 一键生成带皮肤、抬头、小纸条与当前菜单的专属分享短链
+  function buildCustomShareUrl() {
+    const deck = activeDeck();
+    const payload = {
+      t: state.theme,
+      h: giftTitleIn.value.trim().slice(0, 16),
+      m: giftMsgIn.value.trim().slice(0, 36),
+      n: deck ? deck.name : '专属菜单',
+      o: deck ? deck.options.map(x => [x.name, x.platform, x.weight, x.note || '']) : []
+    };
+    const isHttp = /^https?:$/i.test(window.location.protocol);
+    const base = isHttp
+      ? (window.location.origin + window.location.pathname + window.location.search)
+      : 'https://xh0915.github.io/cat-food-wheel/';
+    return base + '#cat=' + encodeB64Obj(payload);
   }
 
   function checkUrlHashImport() {
     try {
       const hash = window.location.hash || '';
+      const cm = /#?cat=([A-Za-z0-9_-]+)/.exec(hash);
+      if (cm) {
+        const obj = decodeB64Obj(cm[1]);
+        if (obj && Array.isArray(obj.o) && obj.o.length) {
+          const opts = obj.o.slice(0, MAX_OPTIONS).map(arr => normalizeOption({
+            name: arr[0], platform: arr[1], weight: arr[2], note: arr[3] || ''
+          })).filter(x => x.name);
+          if (opts.length) {
+            const newId = 'link_' + Date.now().toString(36);
+            state.decks.push({ id: newId, name: String(obj.n || '专属菜单').slice(0, 10), builtin: false, options: opts });
+            state.activeDeckId = newId;
+          }
+          if (['cream', 'peach', 'matcha', 'sky', 'night'].indexOf(obj.t) >= 0) state.theme = obj.t;
+          if (typeof obj.h === 'string' && obj.h.trim()) state.customTitle = obj.h.trim().slice(0, 16);
+          if (typeof obj.m === 'string' && obj.m.trim()) state.giftMsg = obj.m.trim().slice(0, 36);
+          persist();
+          try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) {}
+          setTimeout(() => { launchConfetti(); toast('收到一份好友定制的专属转盘！'); }, 260);
+          return;
+        }
+      }
       if (hash.indexOf('CATMENU:') < 0) return;
       const parsed = decodeMenuCode(decodeURIComponent(hash));
       if (!parsed || !parsed.options.length) return;
@@ -4110,32 +4749,242 @@ body {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  // ---------- 飘浮小爱心粒子（摸头杀 & 满力释放特效） ----------
+  const HEART_COLORS = ['#f282a2', '#ffbc6e', '#9ecbf5', '#f6a8c0'];
+  function spawnFloatingHearts(x, y, count) {
+    try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) {}
+    const n = count || 4;
+    for (let i = 0; i < n; i++) {
+      const el = document.createElement('span');
+      el.className = 'fw-float-heart';
+      el.style.left = (x + (Math.random() * 28 - 14)) + 'px';
+      el.style.top = (y + (Math.random() * 14 - 7)) + 'px';
+      el.style.setProperty('--hx', Math.round(Math.random() * 44 - 22) + 'px');
+      el.style.animationDelay = (i * 55) + 'ms';
+      const col = HEART_COLORS[i % HEART_COLORS.length];
+      el.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 20.5S4.2 15.2 4.2 9.4A4.4 4.4 0 0 1 12 6.8a4.4 4.4 0 0 1 7.8 2.6c0 5.8-7.8 11.1-7.8 11.1z" fill="' + col + '"/></svg>';
+      document.body.appendChild(el);
+      setTimeout(() => { if (el.parentNode) el.parentNode.removeChild(el); }, 1100);
+    }
+  }
+
+  // ---------- 长按蓄力肉垫小猫开转（短按照常即转，长按充满彩虹能量环） ----------
+  const ARC_CIRC = 320.44;
+  let chargeState = null;
+
+  function playChargeBlip(ratio) {
+    if (!state.sound) return;
+    const a = ensureCtx();
+    if (!a) return;
+    try {
+      const t = a.currentTime;
+      const o = a.createOscillator(), g = a.createGain();
+      o.type = 'sine';
+      o.frequency.value = 390 + ratio * 380;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.055, t + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.08);
+      o.connect(g); g.connect(a.destination);
+      o.start(t); o.stop(t + 0.09);
+    } catch (e) {}
+  }
+
+  function clearChargeVisual() {
+    if (chargeState && chargeState.raf) cancelAnimationFrame(chargeState.raf);
+    chargeState = null;
+    if (chargeArc) chargeArc.style.strokeDashoffset = String(ARC_CIRC);
+    if (!spinning) {
+      goTxt.textContent = '开转';
+      setCatMood(activeOptions().length >= 2 ? 'idle' : 'empty');
+    }
+  }
+
+  function attachChargeSpin(btn) {
+    btn.addEventListener('pointerdown', e => {
+      if (e.button && e.button !== 0) return;
+      if (spinning) return;
+      if (activeOptions().length < 2) {
+        toast('至少要有 2 个开启的选项才能开转哦');
+        return;
+      }
+      ensureCtx();
+      const start = performance.now();
+      chargeState = { id: e.pointerId, btn: btn, start: start, ratio: 0, charging: false, lastBlip: 0, raf: null };
+      try { btn.setPointerCapture(e.pointerId); } catch (err) {}
+
+      const tickCharge = now => {
+        if (!chargeState) return;
+        const held = now - chargeState.start;
+        if (held >= 170) {
+          if (!chargeState.charging) {
+            chargeState.charging = true;
+            setCatMood('charge');
+            goTxt.textContent = '蓄力';
+          }
+          const ratio = Math.min(1, (held - 170) / 1150);
+          chargeState.ratio = ratio;
+          if (chargeArc) chargeArc.style.strokeDashoffset = (ARC_CIRC * (1 - ratio)).toFixed(2);
+          if (ratio >= 0.98) goTxt.textContent = '满啦!';
+          if (now - chargeState.lastBlip > 165) {
+            chargeState.lastBlip = now;
+            playChargeBlip(ratio);
+            if (ratio > 0.7) vibrate(6);
+          }
+        }
+        chargeState.raf = requestAnimationFrame(tickCharge);
+      };
+      chargeState.raf = requestAnimationFrame(tickCharge);
+    });
+
+    const finishCharge = e => {
+      if (!chargeState || e.pointerId !== chargeState.id) return;
+      const st = chargeState;
+      clearChargeVisual();
+      const extra = st.charging ? Math.max(1, Math.round(st.ratio * 7)) : 0;
+      if (st.charging && st.ratio >= 0.35) {
+        const rect = centerBtn.getBoundingClientRect();
+        spawnFloatingHearts(rect.left + rect.width / 2, rect.top + 8, st.ratio > 0.85 ? 6 : 4);
+      }
+      spin(extra, false);
+    };
+
+    btn.addEventListener('pointerup', finishCharge);
+    btn.addEventListener('pointercancel', () => clearChargeVisual());
+    btn.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.code === 'Space') {
+        e.preventDefault();
+        spin(0, false);
+      }
+    });
+  }
+
+  attachChargeSpin(centerBtn);
+  attachChargeSpin(spinBtn);
+
+  // ---------- 双人互选「你划我转」防甩锅模式 ----------
+  function renderDuoGrid() {
+    const deck = activeDeck();
+    const opts = deck ? deck.options : [];
+    const pal = currentPalette();
+    duoGrid.innerHTML = '';
+    const remainCnt = opts.filter(o => !duoPassedIds.has(o.id)).length;
+    const passCnt = opts.length - remainCnt;
+    duoStatTxt.textContent = '已划掉 ' + passCnt + ' 家 · 剩 ' + remainCnt + ' 家进转盘';
+
+    opts.forEach((o, i) => {
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'fw-duo-card' + (duoPassedIds.has(o.id) ? ' is-passed' : '');
+      const ic = document.createElement('span');
+      ic.className = 'fw-duo-card-ic';
+      ic.style.background = pal[i % pal.length];
+      ic.innerHTML = foodIconSvg(o.name);
+      const nm = document.createElement('span');
+      nm.className = 'fw-duo-card-nm';
+      nm.textContent = o.name;
+      const tag = document.createElement('span');
+      tag.className = 'fw-duo-pass-tag';
+      tag.textContent = '今日 PASS';
+      card.appendChild(ic);
+      card.appendChild(nm);
+      card.appendChild(tag);
+      card.addEventListener('click', () => {
+        if (duoPassedIds.has(o.id)) {
+          duoPassedIds.delete(o.id);
+        } else {
+          const left = opts.filter(x => !duoPassedIds.has(x.id)).length;
+          if (left <= 2) {
+            toast('至少要留 2 家给小猫转盘哦');
+            return;
+          }
+          duoPassedIds.add(o.id);
+        }
+        playPop();
+        renderDuoGrid();
+      });
+      duoGrid.appendChild(card);
+    });
+  }
+
+  duoOpenBtn.addEventListener('click', () => {
+    if (spinning) { toast('正在转盘中，停下来再玩双人互选哦'); return; }
+    const deck = activeDeck();
+    if (!deck || deck.options.length < 3) {
+      toast('菜单里至少有 3 家店才好玩「你划我转」哦');
+      return;
+    }
+    duoPassedIds = new Set(deck.options.filter(o => o.enabled === false).map(o => o.id));
+    renderDuoGrid();
+    openModal(duoOverlay);
+  });
+
+  duoResetBtn.addEventListener('click', () => {
+    duoPassedIds.clear();
+    playPop();
+    renderDuoGrid();
+  });
+
+  duoGoBtn.addEventListener('click', () => {
+    const deck = activeDeck();
+    if (!deck) return;
+    deck.options.forEach(o => { o.enabled = !duoPassedIds.has(o.id); });
+    persist();
+    renderList();
+    drawWheel();
+    closeModal(duoOverlay);
+    setTimeout(() => spin(0, false), 280);
+  });
+
   // ---------- 事件绑定 ----------
-  centerBtn.addEventListener('click', () => spin(0, false));
-  spinBtn.addEventListener('click', () => spin(0, false));
   addBtn.addEventListener('click', addSingleOption);
   addName.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); addSingleOption(); } });
 
-  themeBtn.addEventListener('click', () => {
-    const idx = THEME_ORDER.indexOf(state.theme);
-    state.theme = THEME_ORDER[(idx + 1) % THEME_ORDER.length];
-    persist();
-    applyTheme();
-    renderList();
-    playPop();
-    toast('已切换为「' + THEME_META[state.theme].label + '」纸张主题');
+  // 五色甜品手账色板浮层
+  themeBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    mpop.hidden = true;
+    musicBtn.setAttribute('aria-expanded', 'false');
+    const willShow = tpop.hidden;
+    tpop.hidden = !willShow;
+    themeBtn.setAttribute('aria-expanded', String(willShow));
+  });
+
+  swatchGrid.querySelectorAll('[data-theme-pick]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const picked = btn.getAttribute('data-theme-pick');
+      if (!THEME_META[picked]) return;
+      state.theme = picked;
+      persist();
+      applyTheme();
+      renderList();
+      tpop.hidden = true;
+      themeBtn.setAttribute('aria-expanded', 'false');
+      playPop();
+      toast('已换上「' + THEME_META[picked].label + '」手账纸');
+    });
   });
 
   giftDismiss.addEventListener('click', () => {
     state.giftMsg = '';
+    state.giftDismissed = true;
     persist();
     giftBanner.hidden = true;
   });
 
-  const CAT_HI = ['喵呜，今天也好好吃饭呀', '别发呆啦，快转转盘！', '摸摸头，给你加点好运气', '饿了就快点开转吧～'];
+  const CAT_PET_LINES = [
+    '喵呜，果果今天也要好好吃饭呀',
+    '果果再摸我，小猫耳朵要变粉啦～',
+    '呼噜呼噜，偷偷给果果加满好运气！',
+    '小猫已经被果果摸成软乎乎的棉花糖啦',
+    '好啦好啦果果，快长按我蓄力开转吧！'
+  ];
   catLogo.addEventListener('click', () => {
     playPop();
-    toast(CAT_HI[Math.floor(Math.random() * CAT_HI.length)]);
+    const r = catLogo.getBoundingClientRect();
+    spawnFloatingHearts(r.left + r.width / 2, r.top + 8, 4);
+    const msg = CAT_PET_LINES[petCount % CAT_PET_LINES.length];
+    petCount++;
+    toast(msg);
   });
 
   elimToggle.addEventListener('click', () => {
@@ -4268,6 +5117,14 @@ body {
     importText.value = '';
     openModal(shareOverlay);
   });
+  copyLinkBtn.addEventListener('click', () => {
+    const deck = activeDeck();
+    if (!deck || !deck.options.length) { toast('当前菜单为空，先加几个店名吧'); return; }
+    const url = buildCustomShareUrl();
+    copyText(url);
+    playPop();
+    toast('专属网址已复制！发到微信点开就能直接用');
+  });
   exportHtmlBtn.addEventListener('click', exportCustomHtml);
 
   copyCodeBtn.addEventListener('click', () => {
@@ -4317,6 +5174,8 @@ body {
 
   musicBtn.addEventListener('click', e => {
     e.stopPropagation();
+    tpop.hidden = true;
+    themeBtn.setAttribute('aria-expanded', 'false');
     const willShow = mpop.hidden;
     mpop.hidden = !willShow;
     musicBtn.setAttribute('aria-expanded', String(willShow));
@@ -4325,6 +5184,10 @@ body {
     if (!mpop.hidden && !mpop.contains(e.target) && !musicBtn.contains(e.target)) {
       mpop.hidden = true;
       musicBtn.setAttribute('aria-expanded', 'false');
+    }
+    if (!tpop.hidden && !tpop.contains(e.target) && !themeBtn.contains(e.target)) {
+      tpop.hidden = true;
+      themeBtn.setAttribute('aria-expanded', 'false');
     }
   });
   bgmToggle.addEventListener('change', () => {
@@ -4396,10 +5259,10 @@ body {
       state.history[currentWinnerHistoryIdx].eaten = true;
       persist();
       renderHistory();
-      markEatenBtn.textContent = '已打卡开吃 ✓';
+      markEatenBtn.textContent = '果果已打卡 ✓';
       markEatenBtn.disabled = true;
       playPop();
-      toast('祝你吃得开心，小猫替你记下啦');
+      toast('祝果果吃得开心，小猫替你记在小本本上啦');
     }
   });
 
@@ -4499,6 +5362,13 @@ body {
   applyMobileTabs();
   measureWheel();
   updateFabVisibility();
+  // 进入页面时左上角小猫轻轻冒出小爱心欢迎果果
+  setTimeout(() => {
+    try {
+      const r = catLogo.getBoundingClientRect();
+      if (r.width > 0) spawnFloatingHearts(r.left + r.width / 2, r.top + 8, 3);
+    } catch (e) {}
+  }, 420);
 })();
 </script>
 </div>
